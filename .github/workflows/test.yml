@@ -9,7 +9,7 @@ jobs:
   test:
     runs-on: macos-15   # Apple Silicon
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Tap this checkout
         run: |
           mkdir -p "$(brew --repository)/Library/Taps/mondeep31"

@@ -1,0 +1,22 @@
+name: Test formula
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: macos-15   # Apple Silicon
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tap this checkout
+        run: |
+          mkdir -p "$(brew --repository)/Library/Taps/mondeep31"
+          ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/mondeep31/homebrew-tap"
+      - name: Audit
+        run: brew audit --strict --online mondeep31/tap/mbright
+      - name: Install from source
+        run: brew install --build-from-source mondeep31/tap/mbright
+      - name: Test
+        run: brew test mondeep31/tap/mbright

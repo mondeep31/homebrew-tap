@@ -1,8 +1,8 @@
 class Mbright < Formula
   desc "Per-monitor brightness control for Apple Silicon: CLI, menu bar and hotkeys"
   homepage "https://github.com/mondeep31/mbright"
-  url "https://github.com/mondeep31/mbright/archive/refs/tags/v0.3.1.tar.gz"
-  sha256 "8acc0641ed3c725ea1d1f113f74dba44a1cb6fd2409b123a9d672b38aa70b90d"
+  url "https://github.com/mondeep31/mbright/archive/refs/tags/v0.3.2.tar.gz"
+  sha256 "83f0270dcc6bef3fb62cc90f5ef5786ebb339e36051cf538daef6732f514aede"
   license "MIT"
   head "https://github.com/mondeep31/mbright.git", branch: "main"
 
